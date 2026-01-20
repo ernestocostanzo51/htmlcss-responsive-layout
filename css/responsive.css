@@ -1,0 +1,62 @@
+/* Soluzione qui */
+@media screen and (max-width: 768px) {
+
+
+#topbar {
+	display: flex;
+	align-items: flex-start;
+	justify-content: flex-start;
+}
+
+main{
+    padding: 50px;
+}
+
+.recipe-origin{
+    display: inline;
+}
+
+.recipe-name {
+	font-size: 2rem;
+}
+.recipe-info{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.social-networks button{
+    height: 50px;
+    width: 50px;
+}
+
+.ads{
+    display: inline;
+}
+
+
+
+
+
+}
+
+@media screen and (min-width: 992px){
+
+    .recipe-name{
+     font-size:4rem;
+    }
+
+    .recipe-card{
+        display: flex;
+        
+    }
+
+    .social-networks .label{
+        display: inline;
+    }
+
+    
+
+
+
+}
